@@ -19,7 +19,7 @@ namespace SimpleMemoryCacheDemo.Services
                 Console.WriteLine("✅ Cache hit — returning from memory");
                 return cachedUsers;
             }
-
+            
             Console.WriteLine("❌ Cache miss — simulating DB fetch...");
 
             var users = new List<string> { "Omer", "Ali", "Sara", "Zain" };

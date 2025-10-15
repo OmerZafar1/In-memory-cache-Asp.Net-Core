@@ -18,8 +18,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -28,7 +32,7 @@
               "RelativeDocumentMoniker": "SimpleMemoryCacheDemo\\UserService.cs",
               "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\SimpleMemoryCacheDemo\\SimpleMemoryCacheDemo\\UserService.cs",
               "RelativeToolTip": "SimpleMemoryCacheDemo\\UserService.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBEAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBUAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T06:39:02.902Z",
               "EditorCaption": ""
@@ -43,8 +47,7 @@
               "RelativeToolTip": "SimpleMemoryCacheDemo\\Program.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAuwCUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:37:21.327Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T06:37:21.327Z"
             }
           ]
         }
